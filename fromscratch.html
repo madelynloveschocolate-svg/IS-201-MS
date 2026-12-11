@@ -157,18 +157,18 @@
         <section class="tableau-section" aria-labelledby="tableau-heading">
             <p class="section-label">Explore</p>
             <h2 id="tableau-heading">Map Dashboard</h2>
-            <div class="tableauPlaceholder" id="viz1797017215065">
+            <div class="tableauPlaceholder" id="viz1797022432614" style="position: relative">
                 <noscript>
                     <a href="#">
-                        <img alt="Map Dashboard" src="https://public.tableau.com/static/images/57/57J6CQP62/1_rss.png">
+                        <img alt="Dashboard 1" src="https://public.tableau.com/static/images/GJ/GJYYJFFD9/1_rss.png" style="border: none">
                     </a>
                 </noscript>
                 <object class="tableauViz" style="display:none;">
                     <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
                     <param name="embed_code_version" value="3">
-                    <param name="path" value="shared%2F57J6CQP62">
+                    <param name="path" value="shared%2FGJYYJFFD9">
                     <param name="toolbar" value="yes">
-                    <param name="static_image" value="https://public.tableau.com/static/images/57/57J6CQP62/1.png">
+                    <param name="static_image" value="https://public.tableau.com/static/images/GJ/GJYYJFFD9/1.png">
                     <param name="animate_transition" value="yes">
                     <param name="display_static_image" value="yes">
                     <param name="display_spinner" value="yes">
@@ -178,13 +178,21 @@
                 </object>
             </div>
             <script>
-                var tableauContainer = document.getElementById("viz1797017215065");
-                var tableauViz = tableauContainer.getElementsByTagName("object")[0];
-                tableauViz.style.width = "100%";
-                tableauViz.style.height = (tableauContainer.offsetWidth * 0.75) + "px";
-                var tableauScript = document.createElement("script");
-                tableauScript.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
-                tableauViz.parentNode.insertBefore(tableauScript, tableauViz);
+                var divElement = document.getElementById("viz1797022432614");
+                var vizElement = divElement.getElementsByTagName("object")[0];
+                if (divElement.offsetWidth > 800) {
+                    vizElement.style.width = "1024px";
+                    vizElement.style.height = "795px";
+                } else if (divElement.offsetWidth > 500) {
+                    vizElement.style.width = "1024px";
+                    vizElement.style.height = "795px";
+                } else {
+                    vizElement.style.width = "100%";
+                    vizElement.style.height = "1727px";
+                }
+                var scriptElement = document.createElement("script");
+                scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
             </script>
         </section>
         <div class="back-navigation">
